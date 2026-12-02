@@ -5,10 +5,9 @@
 
 ## Team Members
 1. Naitik Setia-26CSU321
-2. chehak Mehta-26CSU318
-3. Aryan Gupta-26CSU316
-4. Abhishek-26CSU416
-5. Bhavesh Kumar Singh-26CSU403
+2. Aryan Gupta-26CSU316
+3. Abhishek-26CSU416
+4. Bhavesh Kumar Singh-26CSU403
 
 ## Project Description
 Tic-Tac-Toe is a simple two-player game developed using the C programming language. The game is played on a 3×3 grid where two players take turns marking their positions with X and O.
